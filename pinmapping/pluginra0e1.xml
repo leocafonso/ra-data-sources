@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?eclipse version="3.4"?>
+<plugin>
+  <extension point="com.tasking.pinmapper.mapping">
+    <vendor caption="Renesas" id="renesas" />
+    <group caption="Renesas RA" id="renesas.ra" />
+    <family caption="Renesas RA0E1" id="renesas.ra0e1" />
+    <mapping vendor="renesas" group="renesas.ra" family="renesas.ra0e1" device="renesas.ra0e1_lqfp32" package="renesas.32lqfp" path="platform:/base/../internal/projectgen/ra/${version}/pinmapping/PinCfgR7FA0E10xxxFJ.xml" />
+    <mapping vendor="renesas" group="renesas.ra" family="renesas.ra0e1" device="renesas.ra0e1_hwqfn32" package="renesas.32hwqfn" path="platform:/base/../internal/projectgen/ra/${version}/pinmapping/PinCfgR7FA0E10xxxNH.xml" />
+    <mapping vendor="renesas" group="renesas.ra" family="renesas.ra0e1" device="renesas.ra0e1_hwqfn24" package="renesas.24hwqfn" path="platform:/base/../internal/projectgen/ra/${version}/pinmapping/PinCfgR7FA0E10xxxNK.xml" />
+    <mapping vendor="renesas" group="renesas.ra" family="renesas.ra0e1" device="renesas.ra0e1_lssop20" package="renesas.20lssop" path="platform:/base/../internal/projectgen/ra/${version}/pinmapping/PinCfgR7FA0E10xxxSC.xml" />
+    <mapping vendor="renesas" group="renesas.ra" family="renesas.ra0e1" device="renesas.ra0e1_hwqfn16" package="renesas.16hwqfn" path="platform:/base/../internal/projectgen/ra/${version}/pinmapping/PinCfgR7FA0E10xxxNL.xml" />
+  </extension>
+</plugin>

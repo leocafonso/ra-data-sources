@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<projgen:Container xmi:version="2.0" xmlns:projgen="http:///projgen.ecore" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xmi="http://www.omg.org/XMI" xsi:schemaLocation="http:///projgen.ecore ProjGen.ecore">
+  <Target shortName="ARM_RA" target="ARM_RA">
+    <CpuType shortName="RA2" isUsedInPG="true">
+      <Cpu shortName="RA2T1" compilerCpuType="cortex-m23">
+        <BuilderOptions optionName="Capabilities" value="renesaspincfg" />
+        <PinCountRZTC shortName="RA2T1 - 48 Pin" isUsedInPG="true" PinNumber="48">
+          <Device shortName="R7FA2T1073CFL" DeviceCommand="R7FA2T107" />
+          <Device shortName="R7FA2T1073CNE" DeviceCommand="R7FA2T107" />
+          <Device shortName="R7FA2T1074CFL" DeviceCommand="R7FA2T107" />
+          <Device shortName="R7FA2T1074CNE" DeviceCommand="R7FA2T107" />
+        </PinCountRZTC>
+        <PinCountRZTC shortName="RA2T1 - 32 Pin" isUsedInPG="true" PinNumber="32">
+          <Device shortName="R7FA2T1073CFJ" DeviceCommand="R7FA2T107" />
+          <Device shortName="R7FA2T1073CNH" DeviceCommand="R7FA2T107" />
+          <Device shortName="R7FA2T1074CFJ" DeviceCommand="R7FA2T107" />
+          <Device shortName="R7FA2T1074CNH" DeviceCommand="R7FA2T107" />
+        </PinCountRZTC>
+      </Cpu>
+    </CpuType>
+  </Target>
+</projgen:Container>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<projgen:Container xmi:version="2.0" xmlns:projgen="http:///projgen.ecore" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xmi="http://www.omg.org/XMI" xsi:schemaLocation="http:///projgen.ecore ProjGen.ecore">
+  <Target shortName="ARM_RA" target="ARM_RA">
+    <CpuType shortName="RA0" isUsedInPG="true">
+      <Cpu shortName="RA0E2" compilerCpuType="cortex-m23">
+        <BuilderOptions optionName="Capabilities" value="renesaspincfg" />
+        <PinCountRZTC shortName="RA0E2 - 64 Pin" isUsedInPG="true" PinNumber="64">
+          <Device shortName="R7FA0E2094CFM" DeviceCommand="R7FA0E209" />
+          <Device shortName="R7FA0E2093CFM" DeviceCommand="R7FA0E209" />
+          <Device shortName="R7FA0E2074CFM" DeviceCommand="R7FA0E207" />
+          <Device shortName="R7FA0E2073CFM" DeviceCommand="R7FA0E207" />
+        </PinCountRZTC>
+        <PinCountRZTC shortName="RA0E2 - 48 Pin" isUsedInPG="true" PinNumber="48">
+          <Device shortName="R7FA0E2094CFL" DeviceCommand="R7FA0E209" />
+          <Device shortName="R7FA0E2093CFL" DeviceCommand="R7FA0E209" />
+          <Device shortName="R7FA0E2074CFL" DeviceCommand="R7FA0E207" />
+          <Device shortName="R7FA0E2073CFL" DeviceCommand="R7FA0E207" />
+          <Device shortName="R7FA0E2094CNE" DeviceCommand="R7FA0E209" />
+          <Device shortName="R7FA0E2093CNE" DeviceCommand="R7FA0E209" />
+          <Device shortName="R7FA0E2074CNE" DeviceCommand="R7FA0E207" />
+          <Device shortName="R7FA0E2073CNE" DeviceCommand="R7FA0E207" />
+        </PinCountRZTC>
+        <PinCountRZTC shortName="RA0E2 - 32 Pin" isUsedInPG="true" PinNumber="32">
+          <Device shortName="R7FA0E2094CFJ" DeviceCommand="R7FA0E209" />
+          <Device shortName="R7FA0E2093CFJ" DeviceCommand="R7FA0E209" />
+          <Device shortName="R7FA0E2074CFJ" DeviceCommand="R7FA0E207" />
+          <Device shortName="R7FA0E2073CFJ" DeviceCommand="R7FA0E207" />
+          <Device shortName="R7FA0E2094CNH" DeviceCommand="R7FA0E209" />
+          <Device shortName="R7FA0E2093CNH" DeviceCommand="R7FA0E209" />
+          <Device shortName="R7FA0E2074CNH" DeviceCommand="R7FA0E207" />
+          <Device shortName="R7FA0E2073CNH" DeviceCommand="R7FA0E207" />
+        </PinCountRZTC>
+      </Cpu>
+    </CpuType>
+  </Target>
+</projgen:Container>

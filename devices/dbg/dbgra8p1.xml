@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+<deviceconfig>
+  
+  
+  <device>
+    <name>R7KA8P1AD</name>
+    <series>RA</series>
+    <family>RA8</family>
+    <server>
+      <params>
+        <param>-t R7KA8P1AD</param>
+      </params>
+    </server>
+    <initcmd />
+    <runcmd />
+    <supportFileTarget>com.renesas.ide.supportfiles.ra.debug.debugSupportFileTarget</supportFileTarget>
+    <extraAttributes>
+      <booleanAttribute key="com.renesas.hardwaredebug.jlink.connection.defaultSwi" value="true" />
+      <booleanAttribute key="com.renesas.hardwaredebug.trustZone.authLevel.support" value="true" />
+      <booleanAttribute key="com.renesas.hardwaredebug.trustZone.support" value="true" />
+    </extraAttributes>
+  </device>
+  <device>
+    <name>R7KA8P1AF</name>
+    <series>RA</series>
+    <family>RA8</family>
+    <server>
+      <params>
+        <param>-t R7KA8P1AF</param>
+      </params>
+    </server>
+    <initcmd />
+    <runcmd />
+    <supportFileTarget>com.renesas.ide.supportfiles.ra.debug.debugSupportFileTarget</supportFileTarget>
+    <extraAttributes>
+      <booleanAttribute key="com.renesas.hardwaredebug.jlink.connection.defaultSwi" value="true" />
+      <booleanAttribute key="com.renesas.hardwaredebug.trustZone.authLevel.support" value="true" />
+      <booleanAttribute key="com.renesas.hardwaredebug.trustZone.support" value="true" />
+    </extraAttributes>
+  </device>
+  <device>
+    <name>R7KA8P1BD</name>
+    <series>RA</series>
+    <family>RA8</family>
+    <server>
+      <params>
+        <param>-t R7KA8P1BD</param>
+      </params>
+    </server>
+    <initcmd />
+    <runcmd />
+    <supportFileTarget>com.renesas.ide.supportfiles.ra.debug.debugSupportFileTarget</supportFileTarget>
+    <extraAttributes>
+      <booleanAttribute key="com.renesas.hardwaredebug.jlink.connection.defaultSwi" value="true" />
+      <booleanAttribute key="com.renesas.hardwaredebug.trustZone.authLevel.support" value="true" />
+      <booleanAttribute key="com.renesas.hardwaredebug.trustZone.support" value="true" />
+    </extraAttributes>
+  </device>
+  <device>
+    <name>R7KA8P1BF</name>
+    <series>RA</series>
+    <family>RA8</family>
+    <server>
+      <params>
+        <param>-t R7KA8P1BF</param>
+      </params>
+    </server>
+    <initcmd />
+    <runcmd />
+    <supportFileTarget>com.renesas.ide.supportfiles.ra.debug.debugSupportFileTarget</supportFileTarget>
+    <extraAttributes>
+      <booleanAttribute key="com.renesas.hardwaredebug.jlink.connection.defaultSwi" value="true" />
+      <booleanAttribute key="com.renesas.hardwaredebug.trustZone.authLevel.support" value="true" />
+      <booleanAttribute key="com.renesas.hardwaredebug.trustZone.support" value="true" />
+    </extraAttributes>
+  </device>
+  <device>
+    <name>R7KA8P1JF</name>
+    <series>RA</series>
+    <family>RA8</family>
+    <server>
+      <params>
+        <param>-t R7KA8P1JF</param>
+      </params>
+    </server>
+    <initcmd />
+    <runcmd />
+    <supportFileTarget>com.renesas.ide.supportfiles.ra.debug.debugSupportFileTarget</supportFileTarget>
+    <extraAttributes>
+      <booleanAttribute key="com.renesas.hardwaredebug.jlink.connection.defaultSwi" value="true" />
+      <booleanAttribute key="com.renesas.hardwaredebug.trustZone.authLevel.support" value="true" />
+      <booleanAttribute key="com.renesas.hardwaredebug.trustZone.support" value="true" />
+    </extraAttributes>
+  </device>
+  <device>
+    <name>R7KA8P1JF_CPU0</name>
+    <series>RA</series>
+    <family>RA8</family>
+    <server>
+      <params>
+        <param>-t R7KA8P1JF_CPU0</param>
+      </params>
+    </server>
+    <initcmd />
+    <runcmd />
+    <supportFileTarget>com.renesas.ide.supportfiles.ra.debug.debugSupportFileTarget</supportFileTarget>
+    <extraAttributes>
+      <booleanAttribute key="com.renesas.hardwaredebug.jlink.connection.defaultSwi" value="true" />
+      <booleanAttribute key="com.renesas.hardwaredebug.trustZone.authLevel.support" value="true" />
+      <booleanAttribute key="com.renesas.hardwaredebug.trustZone.support" value="true" />
+    </extraAttributes>
+  </device>
+  <device>
+    <name>R7KA8P1JF_CPU1</name>
+    <series>RA</series>
+    <family>RA8</family>
+    <server>
+      <params>
+        <param>-t R7KA8P1JF_CPU1</param>
+      </params>
+    </server>
+    <initcmd />
+    <runcmd />
+    <supportFileTarget>com.renesas.ide.supportfiles.ra.debug.debugSupportFileTarget</supportFileTarget>
+    <extraAttributes>
+      <booleanAttribute key="com.renesas.hardwaredebug.jlink.connection.defaultSwi" value="true" />
+      <booleanAttribute key="com.renesas.hardwaredebug.trustZone.authLevel.support" value="true" />
+      <booleanAttribute key="com.renesas.hardwaredebug.trustZone.support" value="true" />
+      <stringAttribute key="com.renesas.cdt.core.runCommandsFile" value="gdbcmds.txt" />
+      <stringAttribute key="com.renesas.cdt.core.runCommands" value="set {int}0x4000F054 = 1&#xA;set {int}0x4000F044 = &lt;__Vectors&gt;&#xA;set {int}0x4000F064 = 0xA501" />
+    </extraAttributes>
+  </device>
+  <device>
+    <name>R7KA8P1KF</name>
+    <series>RA</series>
+    <family>RA8</family>
+    <server>
+      <params>
+        <param>-t R7KA8P1KF</param>
+      </params>
+    </server>
+    <initcmd />
+    <runcmd />
+    <supportFileTarget>com.renesas.ide.supportfiles.ra.debug.debugSupportFileTarget</supportFileTarget>
+    <extraAttributes>
+      <booleanAttribute key="com.renesas.hardwaredebug.jlink.connection.defaultSwi" value="true" />
+      <booleanAttribute key="com.renesas.hardwaredebug.trustZone.authLevel.support" value="true" />
+      <booleanAttribute key="com.renesas.hardwaredebug.trustZone.support" value="true" />
+    </extraAttributes>
+  </device>
+  <device>
+    <name>R7KA8P1KF_CPU0</name>
+    <series>RA</series>
+    <family>RA8</family>
+    <server>
+      <params>
+        <param>-t R7KA8P1KF_CPU0</param>
+      </params>
+    </server>
+    <initcmd />
+    <runcmd />
+    <supportFileTarget>com.renesas.ide.supportfiles.ra.debug.debugSupportFileTarget</supportFileTarget>
+    <extraAttributes>
+      <booleanAttribute key="com.renesas.hardwaredebug.jlink.connection.defaultSwi" value="true" />
+      <booleanAttribute key="com.renesas.hardwaredebug.trustZone.authLevel.support" value="true" />
+      <booleanAttribute key="com.renesas.hardwaredebug.trustZone.support" value="true" />
+    </extraAttributes>
+  </device>
+  <device>
+    <name>R7KA8P1KF_CPU1</name>
+    <series>RA</series>
+    <family>RA8</family>
+    <server>
+      <params>
+        <param>-t R7KA8P1KF_CPU1</param>
+      </params>
+    </server>
+    <initcmd />
+    <runcmd />
+    <supportFileTarget>com.renesas.ide.supportfiles.ra.debug.debugSupportFileTarget</supportFileTarget>
+    <extraAttributes>
+      <booleanAttribute key="com.renesas.hardwaredebug.jlink.connection.defaultSwi" value="true" />
+      <booleanAttribute key="com.renesas.hardwaredebug.trustZone.authLevel.support" value="true" />
+      <booleanAttribute key="com.renesas.hardwaredebug.trustZone.support" value="true" />
+      <stringAttribute key="com.renesas.cdt.core.runCommandsFile" value="gdbcmds.txt" />
+      <stringAttribute key="com.renesas.cdt.core.runCommands" value="set {int}0x4000F054 = 1&#xA;set {int}0x4000F044 = &lt;__Vectors&gt;&#xA;set {int}0x4000F064 = 0xA501" />
+    </extraAttributes>
+  </device>
+</deviceconfig>

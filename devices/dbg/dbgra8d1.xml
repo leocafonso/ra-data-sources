@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<deviceconfig>
+  
+  
+  <device>
+    <name>R7FA8D1AF</name>
+    <series>RA</series>
+    <family>RA8</family>
+    <server>
+      <params>
+        <param>-t R7FA8D1AF</param>
+      </params>
+    </server>
+    <initcmd />
+    <runcmd />
+    <supportFileTarget>com.renesas.ide.supportfiles.ra.debug.debugSupportFileTarget</supportFileTarget>
+    <extraAttributes>
+      <booleanAttribute key="com.renesas.hardwaredebug.jlink.connection.defaultSwi" value="true" />
+      <booleanAttribute key="com.renesas.hardwaredebug.trustZone.authLevel.support" value="true" />
+      <booleanAttribute key="com.renesas.hardwaredebug.trustZone.support" value="true" />
+    </extraAttributes>
+  </device>
+  <device>
+    <name>R7FA8D1AH</name>
+    <series>RA</series>
+    <family>RA8</family>
+    <server>
+      <params>
+        <param>-t R7FA8D1AH</param>
+      </params>
+    </server>
+    <initcmd />
+    <runcmd />
+    <supportFileTarget>com.renesas.ide.supportfiles.ra.debug.debugSupportFileTarget</supportFileTarget>
+    <extraAttributes>
+      <booleanAttribute key="com.renesas.hardwaredebug.jlink.connection.defaultSwi" value="true" />
+      <booleanAttribute key="com.renesas.hardwaredebug.trustZone.authLevel.support" value="true" />
+      <booleanAttribute key="com.renesas.hardwaredebug.trustZone.support" value="true" />
+    </extraAttributes>
+  </device>
+  <device>
+    <name>R7FA8D1BF</name>
+    <series>RA</series>
+    <family>RA8</family>
+    <server>
+      <params>
+        <param>-t R7FA8D1BF</param>
+      </params>
+    </server>
+    <initcmd />
+    <runcmd />
+    <supportFileTarget>com.renesas.ide.supportfiles.ra.debug.debugSupportFileTarget</supportFileTarget>
+    <extraAttributes>
+      <booleanAttribute key="com.renesas.hardwaredebug.jlink.connection.defaultSwi" value="true" />
+      <booleanAttribute key="com.renesas.hardwaredebug.trustZone.authLevel.support" value="true" />
+      <booleanAttribute key="com.renesas.hardwaredebug.trustZone.support" value="true" />
+    </extraAttributes>
+  </device>
+  <device>
+    <name>R7FA8D1BH</name>
+    <series>RA</series>
+    <family>RA8</family>
+    <server>
+      <params>
+        <param>-t R7FA8D1BH</param>
+      </params>
+    </server>
+    <initcmd />
+    <runcmd />
+    <supportFileTarget>com.renesas.ide.supportfiles.ra.debug.debugSupportFileTarget</supportFileTarget>
+    <extraAttributes>
+      <booleanAttribute key="com.renesas.hardwaredebug.jlink.connection.defaultSwi" value="true" />
+      <booleanAttribute key="com.renesas.hardwaredebug.trustZone.authLevel.support" value="true" />
+      <booleanAttribute key="com.renesas.hardwaredebug.trustZone.support" value="true" />
+    </extraAttributes>
+  </device>
+</deviceconfig>

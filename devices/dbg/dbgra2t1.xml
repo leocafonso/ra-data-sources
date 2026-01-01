@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<deviceconfig>
+  
+  
+  <device>
+    <name>R7FA2T107</name>
+    <series>RA</series>
+    <family>RA2</family>
+    <server>
+      <params>
+        <param>-t R7FA2T107</param>
+      </params>
+    </server>
+    <initcmd />
+    <runcmd />
+    <supportFileTarget>com.renesas.ide.supportfiles.ra.debug.debugSupportFileTarget</supportFileTarget>
+    <extraAttributes>
+      <booleanAttribute key="com.renesas.hardwaredebug.jlink.connection.defaultSwi" value="true" />
+    </extraAttributes>
+  </device>
+</deviceconfig>

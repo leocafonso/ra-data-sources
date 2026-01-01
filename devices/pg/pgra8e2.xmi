@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<projgen:Container xmi:version="2.0" xmlns:projgen="http:///projgen.ecore" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xmi="http://www.omg.org/XMI" xsi:schemaLocation="http:///projgen.ecore ProjGen.ecore">
+  <Target shortName="ARM_RA" target="ARM_RA">
+    <CpuType shortName="RA8" isUsedInPG="true">
+      <Cpu shortName="RA8E2" compilerCpuType="cortex-m85">
+        <BuilderOptions optionName="Capabilities" value="renesaspincfg;trustzone" />
+        <PinCountRZTC shortName="RA8E2 - 224 Pin" isUsedInPG="true" PinNumber="224">
+          <Device shortName="R7FA8E2AFDCBD" DeviceCommand="R7FA8E2AF" />
+        </PinCountRZTC>
+      </Cpu>
+    </CpuType>
+  </Target>
+</projgen:Container>

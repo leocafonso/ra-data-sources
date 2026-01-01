@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<projgen:Container xmi:version="2.0" xmlns:projgen="http:///projgen.ecore" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xmi="http://www.omg.org/XMI" xsi:schemaLocation="http:///projgen.ecore ProjGen.ecore">
+  <Target shortName="ARM_RA" target="ARM_RA">
+    <CpuType shortName="RA6" isUsedInPG="true">
+      <Cpu shortName="RA6T3" compilerCpuType="cortex-m33">
+        <BuilderOptions optionName="Capabilities" value="renesaspincfg;trustzone" />
+        <PinCountRZTC shortName="RA6T3 - 64 Pin" isUsedInPG="true" PinNumber="64">
+          <Device shortName="R7FA6T3BB3CFM" DeviceCommand="R7FA6T3BB" />
+        </PinCountRZTC>
+        <PinCountRZTC shortName="RA6T3 - 48 Pin" isUsedInPG="true" PinNumber="48">
+          <Device shortName="R7FA6T3BB3CFL" DeviceCommand="R7FA6T3BB" />
+          <Device shortName="R7FA6T3BB3CNE" DeviceCommand="R7FA6T3BB" />
+        </PinCountRZTC>
+        <PinCountRZTC shortName="RA6T3 - 32 Pin" isUsedInPG="true" PinNumber="32">
+          <Device shortName="R7FA6T3BB3CFJ" DeviceCommand="R7FA6T3BB" />
+          <Device shortName="R7FA6T3BB3CNH" DeviceCommand="R7FA6T3BB" />
+        </PinCountRZTC>
+      </Cpu>
+    </CpuType>
+  </Target>
+</projgen:Container>

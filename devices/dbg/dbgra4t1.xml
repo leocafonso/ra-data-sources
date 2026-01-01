@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<deviceconfig>
+  
+  
+  <device>
+    <name>R7FA4T1B9</name>
+    <series>RA</series>
+    <family>RA4</family>
+    <server>
+      <params>
+        <param>-t R7FA4T1B9</param>
+      </params>
+    </server>
+    <initcmd />
+    <runcmd />
+    <supportFileTarget>com.renesas.ide.supportfiles.ra.debug.debugSupportFileTarget</supportFileTarget>
+    <extraAttributes>
+      <booleanAttribute key="com.renesas.hardwaredebug.jlink.connection.defaultSwi" value="true" />
+      <booleanAttribute key="com.renesas.hardwaredebug.trustZone.support" value="true" />
+      <booleanAttribute key="com.renesas.hardwaredebug.trustZone.idCodeAuth.support" value="true"/>
+    </extraAttributes>
+  </device>
+  <device>
+    <name>R7FA4T1BB</name>
+    <series>RA</series>
+    <family>RA4</family>
+    <server>
+      <params>
+        <param>-t R7FA4T1BB</param>
+      </params>
+    </server>
+    <initcmd />
+    <runcmd />
+    <supportFileTarget>com.renesas.ide.supportfiles.ra.debug.debugSupportFileTarget</supportFileTarget>
+    <extraAttributes>
+      <booleanAttribute key="com.renesas.hardwaredebug.jlink.connection.defaultSwi" value="true" />
+      <booleanAttribute key="com.renesas.hardwaredebug.trustZone.support" value="true" />
+      <booleanAttribute key="com.renesas.hardwaredebug.trustZone.idCodeAuth.support" value="true"/>
+    </extraAttributes>
+  </device>
+</deviceconfig>

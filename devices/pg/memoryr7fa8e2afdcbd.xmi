@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<memoryMaps>
+  <memoryMap device="R7FA8E2AFDCBD">
+    <memoryArea type="InternalRom" startAddress="0x02000000" endAddress="0x02100000" wordWidth="0" />
+    <memoryArea type="InternalRam" startAddress="0x22040000" endAddress="0x220e0000" wordWidth="0" />
+  </memoryMap>
+</memoryMaps>

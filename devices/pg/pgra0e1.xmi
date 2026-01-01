@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<projgen:Container xmi:version="2.0" xmlns:projgen="http:///projgen.ecore" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xmi="http://www.omg.org/XMI" xsi:schemaLocation="http:///projgen.ecore ProjGen.ecore">
+  <Target shortName="ARM_RA" target="ARM_RA">
+    <CpuType shortName="RA0" isUsedInPG="true">
+      <Cpu shortName="RA0E1" compilerCpuType="cortex-m23">
+        <BuilderOptions optionName="Capabilities" value="renesaspincfg" />
+        <PinCountRZTC shortName="RA0E1 - 32 Pin" isUsedInPG="true" PinNumber="32">
+          <Device shortName="R7FA0E1073CFJ" DeviceCommand="R7FA0E107" />
+          <Device shortName="R7FA0E1073CNH" DeviceCommand="R7FA0E107" />
+          <Device shortName="R7FA0E1053CFJ" DeviceCommand="R7FA0E105" />
+          <Device shortName="R7FA0E1053CNH" DeviceCommand="R7FA0E105" />
+        </PinCountRZTC>
+        <PinCountRZTC shortName="RA0E1 - 24 Pin" isUsedInPG="true" PinNumber="24">
+          <Device shortName="R7FA0E1073CNK" DeviceCommand="R7FA0E107" />
+          <Device shortName="R7FA0E1053CNK" DeviceCommand="R7FA0E105" />
+        </PinCountRZTC>
+        <PinCountRZTC shortName="RA0E1 - 20 Pin" isUsedInPG="true" PinNumber="20">
+          <Device shortName="R7FA0E1073CSC" DeviceCommand="R7FA0E107" />
+          <Device shortName="R7FA0E1053CSC" DeviceCommand="R7FA0E105" />
+        </PinCountRZTC>
+        <PinCountRZTC shortName="RA0E1 - 16 Pin" isUsedInPG="true" PinNumber="16">
+          <Device shortName="R7FA0E1073CNL" DeviceCommand="R7FA0E107" />
+          <Device shortName="R7FA0E1053CNL" DeviceCommand="R7FA0E105" />
+        </PinCountRZTC>
+      </Cpu>
+    </CpuType>
+  </Target>
+</projgen:Container>
